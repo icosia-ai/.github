@@ -1,6 +1,6 @@
 # ICOSIA — Real-Time Interactive AI Avatars (ICO-1)
 
-**[ICOSIA](https://icosia.ai)** builds **ICO-1**, a real-time interactive AI avatar and live video streaming API. Generate a lifelike, controllable full-body avatar from a single photo, drive speech and natural gestures over WebSocket, showcase physical products 1:1 on camera, and stream natively to **LiveKit** or **RTMP** at 25 fps.
+**[ICOSIA](https://icosia.ai)** builds **ICO-1**, a real-time interactive AI avatar and live video streaming API. Generate a lifelike, controllable full-body avatar from a single photo, drive speech and natural gestures over WebSocket, showcase physical products 1:1 on camera, and stream natively to **LiveKit** or **RTMP** at 24 fps.
 
 - **Website**: [https://icosia.ai](https://icosia.ai)
 - **Developer Documentation**: [https://developers.icosia.ai](https://developers.icosia.ai)
